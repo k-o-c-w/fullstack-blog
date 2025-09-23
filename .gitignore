@@ -1,41 +1,43 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# 依存物
+node_modules/
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Next.js のビルド/出力
+.next/
+out/
+.next/cache/
 
-# testing
-/coverage
+# 環境変数（絶対コミットしない）
+.env
+.env.local
+.env.*.local
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
+# ログ
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# OSごみ
+.DS_Store
+Thumbs.db
 
-# vercel
-.vercel
+# Vercel（使っていれば）
+.vercel/
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# エディタ
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Prisma / ローカルDB（※schema と migrations はコミットする）
+prisma/*.db
+prisma/*.db-journal
+*.sqlite
+*.db
+
+# テストやツールのキャッシュ
+coverage/
+.eslintcache
+
+# Windows の細かいファイル
+desktop.ini
